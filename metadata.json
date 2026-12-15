@@ -1,0 +1,6 @@
+{
+  "name": "Language of Love",
+  "description": "An interactive 3D botanical bloom sculpted from 22,186 instances of 'I love you' across 117 languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
